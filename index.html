@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Nura Zin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --bg: #fafaf8;
+    --text: #1a1a1a;
+    --muted: #6b6b6b;
+    --accent: #8a5a3c;
+    --border: #e5e2dc;
+    --card-bg: #ffffff;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Inter', system-ui, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 80px 24px 60px;
+  }
+
+  h1, h2, h3 {
+    font-family: 'Fraunces', serif;
+    font-weight: 600;
+    line-height: 1.2;
+  }
+
+  .hero h1 { font-size: 2.2rem; margin-bottom: 8px; }
+  .hero .role { font-size: 1.05rem; color: var(--muted); margin-bottom: 24px; }
+  .hero .pitch { font-size: 1.05rem; max-width: 560px; margin-bottom: 32px; }
+
+  .stat-card {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 24px 28px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+  .stat-number {
+    font-family: 'Fraunces', serif;
+    font-size: 2.4rem;
+    color: var(--accent);
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .stat-label { font-size: 0.92rem; color: var(--muted); }
+
+  section { margin-top: 64px; }
+  section > h2 { font-size: 1.4rem; margin-bottom: 8px; }
+  section > .section-sub { color: var(--muted); font-size: 0.95rem; margin-bottom: 28px; }
+
+  details.card {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 12px;
+    transition: box-shadow 0.2s ease;
+  }
+  details.card:hover { box-shadow: 0 2px 10px rgba(0,0,0,0.04); }
+  details.card summary {
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 1rem;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  details.card summary::-webkit-details-marker { display: none; }
+  details.card summary::after {
+    content: "+";
+    font-size: 1.3rem;
+    color: var(--accent);
+    font-weight: 400;
+    transition: transform 0.2s ease;
+  }
+  details.card[open] summary::after { transform: rotate(45deg); }
+  details.card .body { margin-top: 14px; font-size: 0.95rem; color: #333; }
+  details.card .body p { margin-bottom: 10px; }
+  details.card .body strong { color: var(--text); }
+
+  .skills-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+  .skill-group {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px 18px;
+  }
+  .skill-group h4 {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--accent);
+    margin-bottom: 8px;
+  }
+  .skill-group p { font-size: 0.9rem; color: #444; }
+
+  @media (max-width: 560px) {
+    .skills-grid { grid-template-columns: 1fr; }
+    .stat-card { flex-direction: column; align-items: flex-start; gap: 8px; }
+  }
+
+  footer {
+    margin-top: 72px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+    font-size: 0.9rem;
+    color: var(--muted);
+  }
+  footer a { color: var(--accent); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+</style>
+</head>
+
+<body>
+<div class="wrap">
+
+  <!-- HERO -->
+  <section class="hero" style="margin-top:0;">
+    <h1>Nura Zin</h1>
+    <p class="role">Senior Master Data Specialist — exploring Master Data / Business Analyst / Functional Analyst / SAP / CRM / Data Governance roles</p>
+    <p class="pitch">I help organizations solve the gaps between systems, data, and workflows — turning disconnected processes into ones that work together.</p>
+
+    <div class="stat-card">
+      <div class="stat-number">61,000+</div>
+      <div class="stat-label"><strong>records cleaned</strong> with 100% compliance to global standards — #1 performer across all regional teams worldwide.</div>
+    </div>
+  </section>
+
+  <!-- PROBLEM PATTERNS -->
+  <section>
+    <h2>Problems I recognize in fragmented organizations</h2>
+    <p class="section-sub">Generalized patterns from real work - click to expand.</p>
+
+    <details class="card">
+      <summary>Same customer, three different business partner records</summary>
+      <div class="body">
+        <p><strong>What happens:</strong> Different teams enter the same account/customer independently, with no shared source of truth. With so many fields to key in for a customer or vendor record, it's easy to miss critical details, and duplicates and inconsistent data pile up as a result.</p>
+        <p><strong>How I approach it:</strong> I created a standardized checklist covering the key fields required across the three departments I supported in Southeast Asia, so requesters knew exactly what to fill in before submission, instead of guessing or skipping fields. Pushing this validation upstream, at the point of entry, made the data cleaner from the start.</p>
+        <p><strong>Why it matters:</strong> Stops the mess from being created instead of endlessly cleaning it up, and it made later data migration work far more reliable, since the source data was already in good shape.</p>
+      </div>
+    </details>
+
+    <details class="card">
+      <summary>The rules exist, but some are hard to follow</summary>
+      <div class="body">
+        <p><strong>What happens:</strong> A required system configuration (e.g., how a specific account group and its accounting type are set up) wasn't correctly established, which meant certain payment structures couldn't be properly tracked. Resolving it properly required routing through a global team, which added friction and didn't happen.</p>
+        <p><strong>How I approach it:</strong> When the proper fix isn't moving, I look for a workaround that gets the business unblocked in the meantime, while flagging clearly that it's a temporary measure, not a substitute for the actual root-cause fix.</p>
+        <p><strong>Why it matters:</strong> A workaround keeps things running, but it's not the same as solving the problem. I've learned that when an organization keeps choosing the workaround over the fix, that's a signal worth naming, not just something to keep patching quietly.</p>
+      </div>
+    </details>
+
+    <details class="card">
+      <summary>The real issue was one system away from where it showed up</summary>
+      <div class="body">
+        <p><strong>What happens:</strong> A service admin couldn't release a job after adding an engineer in CRM. An IT ticket was raised, but the error only showed a technical code, not the actual cause, so it sat unresolved and the issue was assumed to be a CRM problem.</p>
+        <p><strong>How I approach it:</strong> Even though this sat outside my direct scope, I traced it upstream instead of leaving it at the surface. The root cause was a wrong cost center assigned during employee registration in the HR system (Workday), which feeds into SAP and CRM downstream. I flagged this to the HR team with a plain explanation of what to correct and why it mattered beyond their own system, since accurate employee data is HR's responsibility regardless of which downstream system it eventually affects.</p>
+        <p><strong>Why it matters:</strong> Some breakages have nothing to do with the system they show up in. Tracing the real source, even outside my own domain, is often the difference between a ticket that sits open indefinitely and one that actually gets resolved.</p>
+      </div>
+    </details>
+
+<details class="card">
+  <summary>Manual requests, no traceability, no accountability</summary>
+  <div class="body">
+    <p><strong>What happens:</strong> Master data requests - new customer/vendor accounts, material creation, material extension: came in via email. No tracking, no visibility into where a request was stuck, and it made data quality controls harder to enforce consistently.</p>
+    <p><strong>How I approach it:</strong> I identified this as a structural gap and proposed moving from email intake to a trackable digital workflow - one that could show request status, route through approvals, and send incomplete requests back for resubmission instead of getting lost in an inbox. I explored the feasibility myself using low-code tools to understand what a modern version of this could look like.</p>
+    <p><strong>Why it matters:</strong> Turning an invisible, easy-to-lose process into something structured and traceable is exactly what data governance is supposed to guarantee.</p>
+  </div>
+</details>
+
+  </section>
+
+  <!-- SKILLS -->
+  <section>
+    <h2>Core Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-group">
+        <h4>Core Expertise</h4>
+        <p>SAP Master Data Governance, SAP CRM, CPQ, SAP ERP (ECC), Fiori, Salesforce.com, Data Quality, Data Cleansing & Reconciliation</p>
+      </div>
+      <div class="skill-group">
+        <h4>Functional & Process</h4>
+        <p>Workflow Troubleshooting, Requirements Gathering, Process Gap Identification, UAT, Cross-Functional Coordination</p>
+      </div>
+      <div class="skill-group">
+        <h4>Tools</h4>
+        <p>SharePoint, Power Apps, Power Automate, Power BI, Excel, SQL (Foundational), ETL</p>
+      </div>
+      <div class="skill-group">
+        <h4>Certifications</h4>
+        <p>Data Privacy, Security, Governance, Risk & Compliance · Fundamentals of Data Governance · SAP Business Analyst · Agile (Jira) · SQL for Data Science</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p><a href="#">GitHub</a></p>
+  </footer>
+
+</div>
+
+</body>
+</html>
